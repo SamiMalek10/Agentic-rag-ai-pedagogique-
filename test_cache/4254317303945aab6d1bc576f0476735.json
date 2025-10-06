@@ -1,0 +1,8 @@
+{
+  "question": "C'est quoi la récursivité?",
+  "answer": " La récursivité est un concept clé en informatique, mathématiques et logique qui permet de définir des fonctions ou des procédures en termes d'appels à eux-mêmes. En d'autres mots, une fonction récursive définit sa propre solution en utilisant plusieurs appels successifs à elle-même pour résoudre des sous-problèmes de plus petite taille jusqu'à ce qu'ils soient faciles à résoudre et qu'une solution globale puisse être construite.\n\nPar exemple, la récursivité peut être utilisée pour calculer les nombres de Fibonacci : une fonction récursive peut appeler elle-même avec des arguments plus petits, jusqu'à ce que l'un (ou les deux) des arguments soit un nombre de Fibonacci connu. Puis, ces résultats peuvent être utilisés pour déterminer le nombre de Fibonacci souhaité.\n\nEn mathématiques, la récursivité peut également être utilisée pour définir certaines séries mathématiques ou des équations récurrences. Dans ces cas, l'objectif est d'établir une relation entre les termes de la suite et de leur position dans cette suite.\n\nEnfin, la récursivité peut être utilisé pour simplifier certaines tâches en programmation en permettant de résoudre des problèmes complexes en brisant-les en sous-problèmes plus petits, lesquels peuvent être résolus par une combinaison de la fonction récursive et d'autres méthodes.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 89.68152022361755,
+  "timestamp": "2025-09-11T21:50:57.483433"
+}

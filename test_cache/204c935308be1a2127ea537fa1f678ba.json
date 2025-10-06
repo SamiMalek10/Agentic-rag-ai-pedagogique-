@@ -1,0 +1,8 @@
+{
+  "question": "Donne-moi 3 exemples pratiques sur Les fonctions en Python",
+  "answer": " Voici trois exemples pratiques d'utilisation des fonctions en Python pour aider les étudiants à comprendre cette fonctionnalité :\n\n1. La fonction greet() permettant de dire bonjour à l'utilisateur en fonction de son nom :\n\n```python\ndef greet(name):\n    print(\"Bonjour, \" + name + \" !\")\n\ngreet(\"Alice\")  # Affiche : Bonjour, Alice !\ngreet(\"Bob\")  # Affiche : Bonjour, Bob !\n```\n\n2. La fonction area_rectangle() calculant l'aire d'un rectangle en utilisant la formule A = longueur * largeur :\n\n```python\ndef area_rectangle(length, width):\n    return length * width\n\nlength = 5\nwidth = 3\nprint(\"L'aire du rectangle est \", area_rectangle(length, width))  # Affiche : L'aire du rectangle est 15\n```\n\n3. La fonction factorielle() calculant le facteuriel d'un nombre entier non nul :\n\n```python\ndef factorielle(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorielle(n-1)\n\nprint(\"Le facteuriel de 5 est \", factorielle(5))  # Affiche : Le facteuriel de 5 est 120\n```",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 93.40817975997925,
+  "timestamp": "2025-09-10T17:56:54.285275"
+}

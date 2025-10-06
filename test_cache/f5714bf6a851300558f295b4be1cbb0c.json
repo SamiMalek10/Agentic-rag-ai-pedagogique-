@@ -1,0 +1,8 @@
+{
+  "question": "Qu'est-ce que la complexité algorithmique?",
+  "answer": " La complexité algorithmique est une mesure de l'efficacité d'un algorithme en fonction du nombre d'opérations effectuées pour résoudre un problème donné, en fonction de la taille de l'entrée (ou du nombre de données) que gère cet algorithme. Elle permet d'évaluer le temps d'exécution de l'algorithme, qui peut varier selon la complexité du problème, et ainsi de comparer les algorithmes pour choisir celui qui est le plus performant.\n\nIl existe deux types principaux de complexité algorithmique : la complexité de temps (désignée par $O(t)$) et la complexité spatiale (ou espace, désignée par $O(s)$).\n\nLa complexité de temps mesure le nombre d'opérations effectuées en fonction de la taille de l'entrée. Par exemple, un algorithme en temps linéaire a une complexité de $O(n)$, où $n$ est la taille de l'entrée (nombre de données).\n\nLa complexité spatiale mesure le nombre d'espace mémoire utilisé par l'algorithme, généralement en fonction de la taille de l'entrée. Par exemple, un algorithme qui utilise $O(n^2)$ est un algorithme dont l'espace mémoire croît au carré avec la taille de l'entrée.\n\nIl existe plusieurs mesures de complexité algorithmique plus précises, comme le théorème de Big O (théorie des asymptotes), qui permettent d'exprimer la complexité en fonction du nombre maximum d'opérations effectuées. Cela peut être utile pour comparer les algorithmes de manière précise et pour trouver des algorithmes plus efficaces.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 275.4674880504608,
+  "timestamp": "2025-09-10T16:29:39.414039"
+}

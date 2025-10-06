@@ -1,0 +1,8 @@
+{
+  "question": "Comment fonctionne le tri rapide?",
+  "answer": " Le tri rapide, également connu sous le nom de tri par sélection directe ou tri par insertion, est une méthode d'algorithme de tri simple et efficace qui permet de classer des éléments dans un tableau selon une certaine règle de comparaison.\n\nPour fonctionner, vous devez suivre les étapes suivantes :\n\n1. Sélectionnez l'élément le plus grand du tableau et le déplacer vers la fin du tableau.\n2. Repetez l'étape 1 en sélectionnant l'élément le plus grand restant dans le tableau non trié jusqu'à ce que tout le tableau soit complètement trié.\n3. Le temps de tri dépend de la taille du tableau et du nombre d'échanges nécessaires pour trier correctement les éléments, mais en général, le temps est de l'ordre de O(n^2).\n4. Cependant, le tri rapide est un algorithme puissant pour trier des données à petite échelle et peut être adapté pour trier efficacement des grandes quantités de données en utilisant la technique de fusion avec des sous-tableaux plus petits (méthode divisive).\n\nIl existe d'autres méthodes de tri couramment utilisées comme le tri par sélection, le tri bulle et le tri par tas, chacune ayant ses propres avantages et inconvénients.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 86.52828478813171,
+  "timestamp": "2025-09-10T16:35:08.958398"
+}

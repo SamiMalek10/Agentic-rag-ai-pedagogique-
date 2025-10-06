@@ -1,0 +1,8 @@
+{
+  "question": "Qu'est-ce qu'une fonction récursive?",
+  "answer": " Une fonction récursive est une fonction qui appelle elle-même pour résoudre un problème de manière itérative, c'est-à-dire en utilisant des sous-problèmes plus petits jusqu'à ce que le problème soit suffisamment petit pour être résolu directement. Cette technique permet d'écrire des algorithmes simple et efficaces pour résoudre divers types de problèmes, notamment ceux qui présentent une structure hiérarchique ou des relations de répétition.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 53.770318031311035,
+  "timestamp": "2025-09-11T21:44:25.856325"
+}

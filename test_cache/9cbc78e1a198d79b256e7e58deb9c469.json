@@ -1,0 +1,8 @@
+{
+  "question": "Tuple et liste, c'est quoi la différence?",
+  "answer": " Les tuple et les listes sont des structures de données utilisées en informatique, qui servent à organiser et manipuler des informations. Cependant, il y a une différence importante entre les deux :\n\n* La liste est une structure de données mutable, c'est-à-dire qu'on peut ajouter ou supprimer des éléments à n'importe quel moment. Les listes peuvent contenir des répétitions d'éléments et sont ordonnées.\n* Le tuple est également une structure de données, mais il s'agit d'une structure immuable. Cela signifie que les tuples ne peuvent pas être modifiés après leur création. Les tuples peuvent contenir des répétitions d'éléments et sont ordonnés.\n\nEn résumé, les deux structures de données ont certaines similitudes, mais la principale différence est que les listes sont mutables tandis que les tuples ne le sont pas.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 55.01842522621155,
+  "timestamp": "2025-09-11T21:59:24.864343"
+}

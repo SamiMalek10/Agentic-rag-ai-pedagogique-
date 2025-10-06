@@ -1,0 +1,8 @@
+{
+  "question": "Compare les listes et les tuples en Python",
+  "answer": " Les listes et les tuples sont des structures de données similaires dans Python, mais ils ont certaines différences importantes.\n\nUne liste est une structure de séquence ordonnée mutable, c'est-à-dire qu'elle peut être modifiée après sa création en ajoutant ou en retirant des éléments. Les éléments d'une liste peuvent également être changés pour prendre d'autres valeurs.\n\nUn tuple est une structure de séquence ordonnée immuable, c'est-à-dire qu'elle ne peut pas être modifiée après sa création. Cela signifie que les éléments d'un tuple ne peuvent pas être ajoutés, supprimés ou changés après leur positionnement initial.\n\nVoici un exemple de création et de manipulation de listes et tuples en Python :\n```python\nliste_exemple = [1, 2, 3, \"four\", True] # Liste\ntuple_exemple = (1, 2, 3, \"four\", True) # Tuple\n\n# Modification de la liste\nliste_exemple[0] = 4 # Remplace le premier élément par 4\nprint(liste_exemple) # Affiche [4, 2, 3, \"four\", True]\n\n# Essai de modification du tuple\ntuple_exemple[0] = 4 # Cette ligne lève une erreur car un tuple est immuable.\n```\nLes listes sont souvent utilisées lorsque l'on a besoin d'une structure de données qui peut être modifiée, tandis que les tuples peuvent être utilisés lorsque l'on a besoin d'une structure de données rapide et simple qui ne doit pas être modifiée.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 99.85960793495178,
+  "timestamp": "2025-09-11T21:54:16.964443"
+}

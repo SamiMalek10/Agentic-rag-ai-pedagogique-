@@ -1,0 +1,8 @@
+{
+  "question": "Quelle est la différence entre une liste et un tuple?",
+  "answer": " Une liste et un tuple sont deux structures de données utilisées pour stocker des éléments dans Python. Cependant, il y a quelques différences importantes entre les listes et les tuples.\n\nUne liste est une structure de données mutable, c'est-à-dire que ses éléments peuvent être modifiés ou changés après sa création. On peut utiliser différentes méthodes telles que `append()`, `insert()` ou `remove()` pour ajouter, insérer ou supprimer des éléments dans une liste.\n\nUn tuple est une structure de données immutable, c'est-à-dire que ses éléments ne peuvent pas être modifiés après sa création. Si vous tentez de modifier un tuple en utilisant une méthode comme `append()`, Python vous lancera une erreur. Les tuples sont utiles pour stocker des groupes d'éléments qui ne devraient pas être modifiés, car cela permet d'éviter les erreurs de programmation et d'améliorer la performance de votre code en réduisant le nombre de modifications.\n\nVoici un exemple de création d'une liste et d'un tuple:\n```\nliste = [1, 2, 3]\ntuple = (4, 5, 6)\n```\nVous pouvez voir que la syntaxe est légèrement différente pour créer une liste ou un tuple. Pour ajouter des éléments à une liste, vous pouvez utiliser `liste.append()`, tandis que pour accéder aux éléments d'un tuple, vous devez utiliser des index:\n```\nliste.append(7)\nprint(tuple[1])  # affiche 5\n```",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 99.61345887184143,
+  "timestamp": "2025-09-11T21:52:37.101271"
+}

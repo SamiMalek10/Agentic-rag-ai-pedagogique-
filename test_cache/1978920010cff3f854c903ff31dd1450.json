@@ -1,0 +1,8 @@
+{
+  "question": "Explique ce qu'est une fonction récursive",
+  "answer": " Une fonction récursive est un type de fonction dans la programmation qui appelle elle-même lorsqu'elle doit résoudre un problème complexe. Dans une fonction récursive, une sous-solution du problème est décomposée en plusieurs sous-problèmes plus petits jusqu'à ce qu'ils soient simples suffisamment pour être résolus directement, après quoi ces solutions sont combinées pour fournir la solution complète.\n\nPar exemple, le calcul de la factorielle d'un nombre entier n est une fonction récursive commune. La fonction définie par la formule mathématique : factorielle(n) = n! = n × (n-1)! peut être implémentée en utilisant une fonction récursive en programmation comme suit :\n\n```python\ndef fact(n):\n    if n == 0:\n        return 1\n    else:\n        return n * fact(n - 1)\n```\n\nDans cet exemple, la fonction `fact` appelle elle-même lorsqu'elle est appelée pour un nombre n supérieur à zéro. La fonction récursive se termine lorsque n est égal à zéro et renvoie alors 1 (car factorielle de zéro est défini comme étant 1).",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 68.85874915122986,
+  "timestamp": "2025-09-11T21:45:34.723071"
+}

@@ -1,0 +1,8 @@
+{
+  "question": "Explique le polymorphisme avec un exemple",
+  "answer": " Le polymorphisme est un concept important dans les langages de programmation orientés objets. Il permet d'utiliser des objets de différentes classes qui ont une méthode commune, mais chaque classe peut fournir une définition spécifique pour cette méthode. Ce phénomène s'appelle la sous-typisation dynamique ou surchargage de méthodes.\n\nPar exemple, considérez les classes suivantes : Animal et Chien. Les deux classes ont une méthode commune appelée \"sonner\". L'Animal sonne avec un bruit général, tandis que le Chien sonne en aboiant. Lorsque vous appelez la méthode \"sonner\" sur un objet Animal ou Chien, il y a polymorphisme :\n\n```python\nclass Animal:\n    def sonner(self):\n        print(\"Un bruit général\")\n\nclass Chien(Animal):\n    def sonner(self):\n        print(\"Woof!\")\n\nanimal = Animal()\nchien = Chien()\n\n# Appel de la méthode \"sonner\" sur un objet Animal et un objet Chien\nanimal.sonner()  # Affiche : Un bruit général\nchien.sonner()  # Affiche : Woof!\n```\n\nDans ce code, l'objet animal et chien sont de types différents (Animal et Chien respectivement) mais ils peuvent tous les deux répondre à la même méthode \"sonner\" grâce au polymorphisme.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 133.02002263069153,
+  "timestamp": "2025-09-10T16:21:24.429551"
+}

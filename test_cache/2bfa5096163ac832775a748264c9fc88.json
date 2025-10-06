@@ -1,0 +1,8 @@
+{
+  "question": "Qu'est-ce qu'une fonction récursive en Python?",
+  "answer": " Une fonction récursive est une fonction qui appelle elle-même elle-même. Dans le contexte de Python, une fonction récursive permet d'effectuer une opération jusqu'à ce que certaines conditions soient remplies ou qu'une valeur prédéfinie soit atteinte.\n\nPar exemple, dans le cas de la factorielle d'un nombre entier n, on peut utiliser une fonction récursive comme suit :\n```python\ndef fact(n):\n    if n == 0:\n        return 1\n    else:\n        return n * fact(n-1)\n```\nDans cet exemple, la fonction `fact()` appelle elle-même à chaque étape, jusqu'à ce qu'elle atteigne la base de récurrence (n=0), à partir de là, elle retourne la factorielle du nombre entré.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 151.56786227226257,
+  "timestamp": "2025-09-10T16:19:57.877725"
+}

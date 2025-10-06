@@ -1,0 +1,8 @@
+{
+  "question": "Qu'est-ce qu'un décorateur en Python?",
+  "answer": " Un décorateur en Python est une fonction ou une structure de contrôle utilisée pour ajouter du code supplémentaire aux fonctions sans modifier directement leur contenu. Les décorateurs permettent d'effectuer des actions telles que la mesure du temps d'exécution, le gestionnaire d'exception, l'accès au contexte ou encore la validation des paramètres d'une fonction.\n\nLes décorateurs sont utilisés en préfixant une fonction avec une autre fonction qui a pour nom de la fonction à décorer et deux parenthèses vides. Ils ont le pouvoir de modifier le comportement de la fonction décorée.\n\nPar exemple :\n```python\ndef decorateur(fonction):\n    def wrapper(*args, **kwargs):\n        print(\"Avant l'exécution de la fonction\")\n        resultat = fonction(*args, **kwargs)\n        print(\"Après l'exécution de la fonction\")\n        return resultat\n    return wrapper\n\n@decorateur\ndef fonction_a_décorer():\n    print(\"Ceci est une fonction simple\")\n\nfonction_a_décorer()\n```\nDans cet exemple, le décorateur `decorateur` est appliqué à la fonction `fonction_a_décorer`. Quand on appelle `fonction_a_décorer`, le code dans le décorateur s'exécute avant et après celui de la fonction décorée.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 102.9456741809845,
+  "timestamp": "2025-09-10T18:13:16.387969"
+}

@@ -1,0 +1,118 @@
+{
+  "timestamp": "2025-09-10T18:20:37.388689",
+  "summary": {
+    "total_tests": 4,
+    "successful_tests": 1,
+    "total_duration": 732.8981468677521
+  },
+  "tests": {
+    "load": {
+      "success": true,
+      "duration": 310.8731288909912,
+      "metrics": {
+        "total_users": 5,
+        "total_requests": 50,
+        "successful_requests": 50,
+        "success_rate": 1.0,
+        "avg_response_time": 5.8040745115280155,
+        "max_response_time": 186.9267213344574,
+        "min_response_time": 0.0005245208740234375,
+        "p95_response_time": 0.02034616470336914,
+        "throughput": 0.16132099695670266
+      },
+      "errors": []
+    },
+    "coherence": {
+      "success": false,
+      "duration": 0.04277777671813965,
+      "metrics": {
+        "total_comparisons": 10,
+        "coherent_responses": 0,
+        "coherence_rate": 0.0,
+        "avg_similarity": 0.2520635478500178,
+        "min_similarity": 0.1885245901639344,
+        "max_similarity": 0.35106382978723405
+      },
+      "errors": []
+    },
+    "retention": {
+      "success": false,
+      "duration": 216.40321254730225,
+      "metrics": {
+        "conversation_length": 10,
+        "context_checks": 9,
+        "successful_retentions": 1,
+        "retention_rate": 0.1111111111111111,
+        "avg_response_length": 1255.9
+      },
+      "errors": []
+    },
+    "pedagogical": {
+      "success": false,
+      "duration": 205.57902765274048,
+      "metrics": {
+        "topic": "Les fonctions en Python",
+        "phases_completed": 5,
+        "pedagogical_score": 0.7,
+        "objectives_coverage": 1.0,
+        "phase_scores": {
+          "explanation": 1.0,
+          "examples": 0.75,
+          "exercises": 1.0,
+          "quiz": 0.0,
+          "summary": 0.75
+        },
+        "detailed_evaluation": {
+          "explanation": {
+            "score": 1.0,
+            "criteria": {
+              "length": true,
+              "structure": true,
+              "examples": true,
+              "clarity": true
+            },
+            "length": 1689
+          },
+          "examples": {
+            "score": 0.75,
+            "criteria": {
+              "has_code": true,
+              "multiple_examples": true,
+              "progressive": false,
+              "explained": true
+            }
+          },
+          "exercises": {
+            "score": 1.0,
+            "criteria": {
+              "has_exercises": true,
+              "progressive": true,
+              "clear_instructions": true,
+              "sufficient_content": true
+            }
+          },
+          "quiz": {
+            "score": 0.0,
+            "criteria": {
+              "has_questions": false,
+              "numbered": false,
+              "has_answers": false,
+              "varied_types": false,
+              "sufficient_questions": false
+            }
+          },
+          "summary": {
+            "score": 0.75,
+            "criteria": {
+              "concise": false,
+              "structured": true,
+              "key_points": true,
+              "complete": true
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  }
+}

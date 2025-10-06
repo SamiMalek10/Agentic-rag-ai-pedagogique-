@@ -1,0 +1,8 @@
+{
+  "question": "Quels sont les types de données de base?",
+  "answer": " Les types de données de base comprennent :\n- Entier (entier)\n- Flottant (flottant à virgule flottante)\n- Chaîne de caractères (chaîne ou string)\n- Booleen (vrai ou faux)\n- Date et heure (date et horaire)\n\nCes types sont les plus courants dans la programmation informatique. Il existe d'autres types spécifiques à chaque langage de programmation, mais ces quatre sont communs à la plupart des langages.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 32.84576201438904,
+  "timestamp": "2025-09-11T22:01:57.254849"
+}

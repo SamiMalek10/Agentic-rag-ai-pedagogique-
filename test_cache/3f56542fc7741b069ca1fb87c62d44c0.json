@@ -1,0 +1,8 @@
+{
+  "question": "En quoi un tuple diffère-t-il d'une liste?",
+  "answer": " Un tuple et une liste sont des structures de données utilisées dans les programmes informatiques pour stocker plusieurs valeurs ensemble. Cependant, il existe quelques différences clés entre les deux :\n\n1. Structure: Une liste est un conteneur ordonné de données qui peut changer de taille en ajoutant ou en supprimant des éléments, tandis qu'un tuple est un conteneur non-ordonné de données de taille fixe, c'est-à-dire que sa taille ne peut pas être modifiée une fois créé.\n\n2. Type de données: Les éléments d'une liste peuvent avoir des types de données différents, alors qu'un tuple doit contenir des types de données homogènes (c'est-à-dire les mêmes types).\n\n3. Accès aux données: Les éléments d'une liste peuvent être accédés et modifiés par leur indice, tandis que dans un tuple, on ne peut pas modifier les éléments individuels, mais on peut seulement les afficher.\n\n4. Utilisation: Les tuples sont souvent utilisés pour stocker des informations qui doivent être maintenues à l'état immuable et où le maintien de leur ordre initial est inutile (par exemple, en mathématiques pour représenter un point dans le plan ou dans l'espace). Les listes sont plus adaptées lorsque la mutation des éléments peut être nécessaire, par exemple lors de traitements répétitifs sur les données.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 86.14843487739563,
+  "timestamp": "2025-09-11T21:57:16.614733"
+}

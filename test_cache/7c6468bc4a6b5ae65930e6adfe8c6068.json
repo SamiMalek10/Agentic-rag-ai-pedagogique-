@@ -1,0 +1,8 @@
+{
+  "question": "Définis la récursivité en programmation",
+  "answer": " La récursivité est une technique de programmation dans laquelle une fonction ou une procédure appelle elle-même d'autres fonctions ou procédures identiques, de manière à résoudre un problème en le divisant en sous-problèmes plus petits. Cela permet de simplifier les algorithmes complexes et de les rendre plus efficaces.\n\nPar exemple, la factorielle d'un nombre entier est calculée en utilisant une fonction récursive qui multiplie un entier par sa factorielle décroissante jusqu'à atteindre 1 :\n\n```\nint fact(int n) {\n if (n == 0 || n == 1)\n return 1;\n else\n return n * fact(n - 1);\n}\n```\n\nDans cet exemple, la fonction \"fact\" appelle elle-même avec un nombre décroissant jusqu'à atteindre 1, et enfin retourne le résultat calculé.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 53.80431008338928,
+  "timestamp": "2025-09-11T21:46:28.531351"
+}

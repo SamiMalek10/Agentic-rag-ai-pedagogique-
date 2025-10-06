@@ -1,0 +1,8 @@
+{
+  "question": "Comment fonctionne une fonction qui s'appelle elle-même?",
+  "answer": " Une fonction se nommée elle-même est appelée une fonction récursive. Cette fonction effectue des calculs en réutilisant son propre code dans la définition de sa logique. Cela permet de résoudre certaines classes de problèmes qui ne peuvent pas être résolus par une simple itération itérative (avec un boucle).\n\nPar exemple, le calcul de la factorielle d'un nombre est une fonction récursive :\n\n```python\ndef factorielle(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorielle(n-1)\n\n# On peut appeler cette fonction pour calculer la factorielle de 5\nprint(factorielle(5))  # affiche : 120\n```\n\nDans ce code, la fonction `factorielle()` se réutilise à chaque appel pour résoudre le problème. Elle ne peut pas être résolue par une simple boucle itérative en utilisant uniquement des variables et des conditions.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 55.84305763244629,
+  "timestamp": "2025-09-11T21:47:24.379427"
+}

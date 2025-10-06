@@ -1,0 +1,8 @@
+{
+  "question": "Explique-moi Les fonctions en Python pour un débutant",
+  "answer": " Bien sûr! Je suis heureux de vous aider !\n\nLes fonctions sont des blocs d'exécution indépendants dans un programme Python. Elles permettent de regrouper des instructions pour les réutiliser et les rendre plus lisible. Voici une explication simple de plusieurs fonctions courantes utilisées par les débutants :\n\n1. `print()` : Affiche du texte ou des valeurs dans la console. Par exemple : `print(\"Bonjour monde !\")`.\n2. `input()` : Lit une entrée de clavier, généralement pour demander à l'utilisateur d'introduire une valeur. Par exemple : `nom = input(\"Entrez votre nom : \")`.\n3. `type()` : Renvoie le type d'une variable. Par exemple : `print(type(123))` renverra `<class 'int'>`.\n4. `len()` : Renvoie la longueur (nombre d'éléments) d'un conteneur, comme une chaîne de caractères ou une liste. Par exemple : `longueur = len(\"Bonjour monde !\")`.\n5. `range()` : Crée un objet `range`, qui peut être utilisé pour itérer sur une suite d'entiers. La syntaxe est `range(début, fin, pas)`. Par exemple : `for i in range(0, 10, 2)` permettra de parcourir les entiers de 0 à 9 en sautant de deux en deux.\n6. `if, elif, else` : Permettent d'exécuter une ou plusieurs instructions selon certaines conditions. Par exemple : `if x > y : print(\"x est supérieur à y\")`.\n7. `for` et `while` : sont utilisés pour itérer sur une structure de données (liste, chaîne de caractères, etc.) ou pour répéter des instructions jusqu'à une condition spécifique. Par exemple : `for i in [1, 2, 3] : print(i)` permettra d'imprimer les nombres de 1 à 3.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 138.43066549301147,
+  "timestamp": "2025-09-10T17:55:20.872840"
+}

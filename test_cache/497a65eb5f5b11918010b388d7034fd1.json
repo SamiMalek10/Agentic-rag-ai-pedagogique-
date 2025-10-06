@@ -1,0 +1,8 @@
+{
+  "question": "Liste vs Tuple: quelles différences?",
+  "answer": " Les listes et les tuples sont deux structures de données utilisées en programmation, notamment dans le langage Python. Il existe néanmoins quelques différences importantes entre ces deux structures :\n\n1. Structure de données mutable vs non-mutable:\n   - Une liste est une structure de données mutable, ce qui signifie que les éléments peuvent être ajoutés, supprimés ou modifiés après la création de la liste.\n   - Un tuple est une structure de données non-mutable, ce qui signifie que les éléments ne peuvent pas être modifiés après la création du tuple.\n\n2. Syntaxe:\n   - Une liste est créée en utilisant des crochets [] et separateur virgule , par exemple : `[1, 2, 3]`.\n   - Un tuple est créé en utilisant des parenthèses () sans séparateur entre les éléments, par exemple : `(1, 2, 3)`.\n\n3. Utilisation:\n   - Les listes sont utiles lorsqu'il y a besoin de modifier la structure de données (ajouter ou supprimer des éléments).\n   - Les tuples sont utiles lorsque l'on veut créer une structure qui ne peut pas être modifiée (par exemple pour représenter des clés primaires dans une base de données).\n\n4. Éléments:\n   - Les éléments d'une liste peuvent avoir différents types (entiers, chaînes de caractères, etc.).\n   - Les éléments d'un tuple doivent également avoir le même type et ce type doit être défini lorsque le tuple est créé.",
+  "sources": [],
+  "used_rag": false,
+  "processing_time": 93.49350547790527,
+  "timestamp": "2025-09-11T21:55:50.462433"
+}
